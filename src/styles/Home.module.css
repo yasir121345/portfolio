@@ -13,7 +13,7 @@
 
 /* Left Content */
 
-.homecontent {
+.homeContent {
   max-width: 600px;
 }
 
@@ -25,18 +25,18 @@
   margin-bottom: 15px;
 }
 
-.homecontent h1 {
+.homeContent h1 {
   font-size: 55px;
   font-weight: bold;
   margin-bottom: 15px;
 }
 
-.homecontent h2 {
+.homeContent h2 {
   font-size: 27px;
   margin-bottom: 20px;
 }
 
-.homecontent h2 span {
+.homeContent h2 span {
   color: #8B5CF6;
 }
 
@@ -62,70 +62,108 @@
   transition: 0.3s;
 }
 
-.primarybtn {
+.primary-btn {
   background-color: #8B5CF6;
   color: white;
 }
 
-.primarybtn:hover {
+.primary-btn:hover {
   background-color: #7C3AED;
   transform: translateY(-3px);
 }
 
-.secondarybtn {
+.secondary-btn {
   border: 1px solid #8B5CF6;
   color: white;
 }
 
-.secondarybtn:hover {
+.secondary-btn:hover {
   background-color: #8B5CF6;
 }
 
 /* Social Links */
 
-.sociallinks {
+.social-links {
   display: flex;
   gap: 25px;
   margin-top: 30px;
 }
 
-.sociallinks a {
-  color: #9CA3AF;
-  text-decoration: none;
+.social-links a {
+  font-size: 14px;
 }
 
-.sociallinks a:hover {
-  color: #8B5CF6;
+.social-links a:hover {
+  color: white;
 }
 
 /* Profile Image */
 
-.homeimage {
+.home-image {
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
-.imagecircle {
+.image-circle {
   width: 330px;
   height: 330px;
 
-  borderradius: 50%;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
   padding: 8px;
 
-  background: lineargradient(
+  background: linear-gradient(
     135deg,
     #8B5CF6,
     #2563EB
   );
 
-  boxshadow: 0 0 40px rgba(139, 92, 246, 0.35);
+  box-shadow: 0 0 40px rgba(139, 92, 246, 0.35);
+  color: white;
+  font-size: 84px;
+  font-weight: bold;
+  letter-spacing: 4px;
 }
 
-.imagecircle img {
-  width: 100%;
-  height: 100%;
+@media (max-width: 1000px) {
+  .home {
+    flex-direction: column-reverse;
+    justify-content: center;
+    text-align: center;
+  }
 
-  border-radius: 50%;
-  object-fit: cover;
+  .homeContent {
+    max-width: 100%;
+  }
+
+  .homebuttons,
+  .social-links {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .home {
+    gap: 30px;
+    padding: 45px 5%;
+  }
+
+  .homeContent h1 {
+    font-size: 40px;
+  }
+
+  .homeContent h2 {
+    font-size: 22px;
+  }
+
+  .homebuttons {
+    flex-wrap: wrap;
+  }
+
+  .image-circle {
+    width: 250px;
+    height: 250px;
+  }
 }

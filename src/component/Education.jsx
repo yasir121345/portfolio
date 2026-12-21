@@ -1,6 +1,5 @@
 
 
-import React from "react";
 import styles from "../styles/Education.module.css";
 
 function Education() {
@@ -9,20 +8,7 @@ function Education() {
     {
       degree: "B.Tech",
       field: "Computer Science Engineering",
-      college: "Your College Name",
-      year: "2024 - 2028"
-    },
-    {
-      degree: "12th Standard",
-      field: "Science",
-      college: "Your School Name",
-      year: "2021 - 2022"
-    },
-    {
-      degree: "10th Standard",
-      field: "General Education",
-      college: "Your School Name",
-      year: "2020"
+      college: "Delhi Institute Of Technology and Management"
     }
   ];
 
@@ -42,7 +28,6 @@ function Education() {
             <h3>{item.degree}</h3>
             <h4>{item.field}</h4>
             <p>{item.college}</p>
-            <span>{item.year}</span>
 
           </div>
         ))}

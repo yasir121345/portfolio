@@ -1,28 +1,16 @@
 
 
-import React from "react";
-import styles from "../styles/project.module.css";
+import styles from "../styles/Project.module.css";
 
 function Projects() {
 
   const projects = [
     {
-      title: "User Management System",
+      title: "Personal Portfolio",
       description:
-        "A React application to manage users with add, edit, delete and view functionality.",
-      technologies: ["React JS", "CSS", "JavaScript", "Axios"]
-    },
-    {
-      title: "Project Two",
-      description:
-        "Add a short description of your second project here.",
-      technologies: ["HTML", "CSS", "JavaScript"]
-    },
-    {
-      title: "Project Three",
-      description:
-        "Add a short description of your third project here.",
-      technologies: ["React JS", "CSS"]
+        "A responsive portfolio website built with React and Vite to present my background, skills, and work.",
+      technologies: ["React", "Vite", "CSS Modules"],
+      url: "https://github.com/yasir121345/portfolio"
     }
   ];
 
@@ -49,6 +37,15 @@ function Projects() {
                 <span key={i}>{tech}</span>
               ))}
             </div>
+
+            <a
+              className={styles.projectLink}
+              href={project.url}
+              target="_blank"
+              rel="noreferrer"
+            >
+              View source
+            </a>
 
           </div>
         ))}

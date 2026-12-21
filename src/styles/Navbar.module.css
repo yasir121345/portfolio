@@ -1,6 +1,7 @@
 
 
 .navbar {
+  position: relative;
   width: 100%;
   height: 80px;
   padding: 0 8%;
@@ -35,7 +36,8 @@
   list-style: none;
 }
 
-.nav-links a {
+.navlinks a {
+  display: block;
   text-decoration: none;
   color: #9CA3AF;
   font-size: 15px;
@@ -43,7 +45,7 @@
   transition: 0.3s;
 }
 
-.nav-links a:hover {
+.navlinks a:hover {
   color: #8B5CF6;
 }
 
@@ -62,7 +64,56 @@
   transition: 0.3s;
 }
 
-.hire-btn:hover {
+.hirebtn:hover {
   background-color: #7C3AED;
   transform: translateY(-2px);
+}
+
+.menuToggle {
+  display: none;
+  padding: 8px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.menuToggle span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  margin: 5px 0;
+  background-color: white;
+}
+
+@media (max-width: 1000px) {
+  .menuToggle {
+    display: block;
+  }
+
+  .navlinks {
+    position: absolute;
+    z-index: 1;
+    top: 100%;
+    left: 0;
+    display: none;
+    width: 100%;
+    padding: 8px 8% 16px;
+    background-color: #0B0F19;
+    border-bottom: 1px solid #1F2937;
+  }
+
+  .navlinks.open {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  .navlinks a {
+    padding: 10px 0;
+  }
+
+  .hirebtn {
+    display: none;
+  }
 }

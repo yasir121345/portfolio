@@ -1,11 +1,10 @@
 
 
-import React from 'react';
 import styles from '../styles/Home.module.css';
 
 function Home() {
   return (
-    <section className={styles.home}>
+    <section className={styles.home} id="home">
 
       {/* Left Content */}
 
@@ -18,13 +17,14 @@ function Home() {
         </h1>
 
         <h2>
-          I'm a <span>Software Developer</span>
+          I'm a <span>Software Engineering Student</span>
         </h2>
 
         <p className={styles.description}>
-          I am a final-year B.Tech Computer Science student
-          passionate about building modern, responsive and
-          user-friendly web applications.
+          I am a B.Tech Computer Science Engineering student at
+          Delhi Institute Of Technology and Management, passionate
+          about building modern, responsive and user-friendly web
+          applications.
         </p>
 
         <div className={styles.homebuttons}>
@@ -38,11 +38,20 @@ function Home() {
         </div>
 
         <div className={styles["social-links"]}>
-          <a href="https://github.com/" target="_blank" rel="noreferrer">
+          <a
+            className={`${styles.btn} ${styles["primary-btn"]}`}
+            href="https://github.com/yasir121345"
+            target="_blank"
+            rel="noreferrer"
+          >
             GitHub
           </a>
-
-          <a href="https://linkedin.com/" target="_blank" rel="noreferrer">
+          <a
+            className={`${styles.btn} ${styles["secondary-btn"]}`}
+            href="https://www.linkedin.com/in/mohammad-yasir-337729338/"
+            target="_blank"
+            rel="noreferrer"
+          >
             LinkedIn
           </a>
         </div>
@@ -53,8 +62,8 @@ function Home() {
 
       <div className={styles["home-image"]}>
 
-        <div className={styles["image-circle"]}>
-          <img src="/profile.png" alt="Mohammad Yasir" />
+        <div className={styles["image-circle"]} aria-hidden="true">
+          MY
         </div>
 
       </div>

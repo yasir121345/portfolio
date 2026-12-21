@@ -1,13 +1,10 @@
-
-
-import React from 'react';
 import styles from '../styles/About.module.css';
 
 function About() {
   return (
     <section id="about" className={styles.about}>
 
-      <div className={styles.heading}>
+      <div className={styles.aboutheading}>
         <p>GET TO KNOW ME</p>
         <h2>About <span>Me</span></h2>
       </div>
@@ -48,7 +45,7 @@ function About() {
 
         <div className={styles.aboutcards}>
 
-          <div className={styles.cardinfo}>
+          <div className={styles.infocard}>
             <h3>B.Tech</h3>
             <p>Degree</p>
           </div>
@@ -59,13 +56,13 @@ function About() {
           </div>
 
           <div className={styles.infocard}>
-            <h3>2027</h3>
-            <p>Graduation Year</p>
+            <h3>DITM</h3>
+            <p>Delhi Institute Of Technology and Management</p>
           </div>
 
           <div className={styles.infocard}>
-            <h3>Fresher</h3>
-            <p>Professional Status</p>
+            <h3>Student</h3>
+            <p>Current Status</p>
           </div>
 
         </div>

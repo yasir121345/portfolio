@@ -32,7 +32,7 @@
 
 .projectscontainer {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
   gap: 25px;
 }
 
@@ -74,14 +74,14 @@
   font-size: 13px;
 }
 
-@media (max-width: 900px) {
-  .projectscontainer {
-    grid-template-columns: repeat(2, 1fr);
-  }
+.projectLink {
+  display: inline-block;
+  margin-top: 20px;
+  color: #A78BFA;
+  text-decoration: none;
 }
 
-@media (max-width: 600px) {
-  .projectscontainer {
-    grid-template-columns: 1fr;
-  }
+.projectLink:hover {
+  color: white;
+  text-decoration: underline;
 }

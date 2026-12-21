@@ -35,44 +35,58 @@
   margin: auto;
 }
 
-.contactcontainer form {
+.contactNote {
+  margin-bottom: 20px;
+  color: #9CA3AF;
+  text-align: center;
+}
+
+.contactForm {
   display: flex;
   flex-direction: column;
   gap: 18px;
 }
 
-.contactcontainer input,
-.contactcontainer textarea {
+.contactForm label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #D1D5DB;
+}
+
+.contactForm input,
+.contactForm textarea {
   width: 100%;
-  padding: 15px;
+  padding: 14px;
   background-color: #0B0F19;
   color: white;
   border: 1px solid #263244;
   border-radius: 8px;
-  outline: none;
-  font-size: 15px;
+  font: inherit;
 }
 
-.contactcontainer input:focus,
-.contactcontainer textarea:focus {
-  border-color: #8B5CF6;
+.contactForm input:focus,
+.contactForm textarea:focus {
+  outline: 2px solid #8B5CF6;
+  outline-offset: 2px;
 }
 
-.contactcontainer textarea {
+.contactForm textarea {
   resize: vertical;
 }
 
-.contactcontainer button {
-  padding: 15px;
+.contactForm button {
+  padding: 14px 22px;
+  border: 0;
+  border-radius: 8px;
   background-color: #8B5CF6;
   color: white;
-  border: none;
-  border-radius: 8px;
-  font-size: 16px;
+  font: inherit;
+  font-weight: bold;
   cursor: pointer;
-  transition: 0.3s;
+  transition: background-color 0.3s;
 }
 
-.contactcontainer button:hover {
+.contactForm button:hover {
   background-color: #7C3AED;
 }

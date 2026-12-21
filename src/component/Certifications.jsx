@@ -1,30 +1,14 @@
 
 
-import React from "react";
 import styles from "../styles/Certifications.module.css";
 
 function Certificates() {
 
-  const certificates = [
-    {
-      title: "React JS Development",
-      platform: "Your Learning Platform",
-      year: "2026",
-      description: "Learned React components, hooks and state management."
-    },
-    {
-      title: "JavaScript Programming",
-      platform: "Your Learning Platform",
-      year: "2026",
-      description: "Learned JavaScript fundamentals and DOM manipulation."
-    },
-    {
-      title: "Web Development",
-      platform: "Your Learning Platform",
-      year: "2025",
-      description: "Learned HTML, CSS and responsive web design."
-    }
-  ];
+  const certificates = [];
+
+  if (certificates.length === 0) {
+    return null;
+  }
 
   return (
     <section className={styles.certificates} id="certificates">

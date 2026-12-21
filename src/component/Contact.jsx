@@ -1,32 +1,22 @@
 
 
-import React, { useState } from "react";
 import styles from "../styles/Contact.module.css";
 
 function Contact() {
+  function handleSubmit(event) {
+    event.preventDefault();
 
-  const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    subject: "",
-    message: ""
-  });
+    const formData = new FormData(event.currentTarget);
+    const name = String(formData.get("name") ?? "").trim();
+    const email = String(formData.get("email") ?? "").trim();
+    const phone = String(formData.get("phone") ?? "").trim();
+    const message = String(formData.get("message") ?? "").trim();
+    const subject = encodeURIComponent(`Portfolio contact from ${name}`);
+    const body = encodeURIComponent(
+      `Name: ${name}\nEmail: ${email}\nContact number: ${phone}\n\nMessage:\n${message}`
+    );
 
-  function handleChange(e) {
-    setFormData({
-      ...formData,
-      [e.target.name]: e.target.value
-    });
-  }
-
-  function handleSubmit(e) {
-    e.preventDefault();
-
-    const mailtoLink = `mailto:your-email@gmail.com?subject=${encodeURIComponent(formData.subject)}&body=${encodeURIComponent(
-      `Name: ${formData.name}\nEmail: ${formData.email}\n\n${formData.message}`
-    )}`;
-
-    window.location.href = mailtoLink;
+    window.location.href = `mailto:yasirkhan1213456@gmail.com?subject=${subject}&body=${body}`;
   }
 
   return (
@@ -39,49 +29,32 @@ function Contact() {
       </div>
 
       <div className={styles.contactcontainer}>
+        <p className={styles.contactNote}>
+          Submitting opens your email app with the message addressed to me.
+        </p>
+        <form className={styles.contactForm} onSubmit={handleSubmit}>
+          <label>
+            Name
+            <input type="text" name="name" autoComplete="name" required />
+          </label>
 
-        <form onSubmit={handleSubmit}>
+          <label>
+            Email
+            <input type="email" name="email" autoComplete="email" required />
+          </label>
 
-          <input
-            type="text"
-            name="name"
-            placeholder="Your Name"
-            value={formData.name}
-            onChange={handleChange}
-            required
-          />
+          <label>
+            Contact number
+            <input type="tel" name="phone" autoComplete="tel" required />
+          </label>
 
-          <input
-            type="email"
-            name="email"
-            placeholder="Your Email"
-            value={formData.email}
-            onChange={handleChange}
-            required
-          />
-
-          <input
-            type="text"
-            name="subject"
-            placeholder="Subject"
-            value={formData.subject}
-            onChange={handleChange}
-            required
-          />
-
-          <textarea
-            name="message"
-            placeholder="Your Message"
-            value={formData.message}
-            onChange={handleChange}
-            rows="6"
-            required
-          />
+          <label>
+            Message
+            <textarea name="message" rows="5" required />
+          </label>
 
           <button type="submit">Send Message</button>
-
         </form>
-
       </div>
 
     </section>
