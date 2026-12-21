@@ -95,7 +95,7 @@ function Home() {
       <div className={styles["home-image"]}>
         <img
           className={styles.portrait}
-          src="/profile.png"
+          src={`${import.meta.env.BASE_URL}profile.png`}
           alt="Mohammad Yasir"
           fetchPriority="high"
         />
