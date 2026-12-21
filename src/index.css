@@ -21,6 +21,17 @@
   --chip-bg: #252044;
   --chip-text: #A78BFA;
   --button-text: #FFFFFF;
+  --hero-bg: #030817;
+  --hero-end: #031B3C;
+  --hero-text: #F8FAFC;
+  --hero-copy: #CBD5E1;
+  --hero-glow: rgba(37, 99, 235, 0.48);
+  --hero-purple: rgba(124, 58, 237, 0.68);
+  --hero-dot: rgba(59, 130, 246, 0.55);
+  --hero-hover: rgba(255, 255, 255, 0.1);
+  --portrait-blend-mode: lighten;
+  --skill-express: #FFFFFF;
+  --skill-github: #F0F6FC;
 }
 
 :root[data-theme='light'] {
@@ -39,6 +50,17 @@
   --chip-bg: #EDE9FE;
   --chip-text: #5B21B6;
   --button-text: #FFFFFF;
+  --hero-bg: #F1F5FB;
+  --hero-end: #E8EEFA;
+  --hero-text: #172033;
+  --hero-copy: #475569;
+  --hero-glow: rgba(37, 99, 235, 0.18);
+  --hero-purple: rgba(124, 58, 237, 0.22);
+  --hero-dot: rgba(37, 99, 235, 0.35);
+  --hero-hover: rgba(15, 23, 42, 0.06);
+  --portrait-blend-mode: normal;
+  --skill-express: #172033;
+  --skill-github: #172033;
 }
 
 html {

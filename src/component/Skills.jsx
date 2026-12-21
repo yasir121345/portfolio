@@ -39,7 +39,7 @@ function Skills() {
             title: "Backend & Database",
             skills: [
                 { name: "Node JS", icon: <FaNodeJs />, color: "#339933" },
-                { name: "Express JS", icon: <SiExpress />, color: "#FFFFFF" },
+                { name: "Express JS", icon: <SiExpress />, color: "var(--skill-express)" },
                 { name: "MongoDB", icon: <SiMongodb />, color: "#47A248" },
                 { name: "MySQL", icon: <SiMysql />, color: "#4479A1" }
             ]
@@ -49,7 +49,7 @@ function Skills() {
             title: "Tools & Technologies",
             skills: [
                 { name: "Git", icon: <FaGitAlt />, color: "#F05032" },
-                { name: "GitHub", icon: <FaGithub />, color: "#F0F6FC" }
+                { name: "GitHub", icon: <FaGithub />, color: "var(--skill-github)" }
             ]
         }
     ];

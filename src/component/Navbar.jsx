@@ -36,9 +36,9 @@ function Navbar({ theme, onToggleTheme }) {
           type="button"
           onClick={onToggleTheme}
           aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`}
+          title={`Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`}
         >
           {theme === 'dark' ? <FaSun aria-hidden="true" /> : <FaMoon aria-hidden="true" />}
-          <span>{theme === 'dark' ? 'Light' : 'Dark'} theme</span>
         </button>
 
         <button
