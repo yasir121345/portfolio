@@ -1,0 +1,83 @@
+
+
+.certificates {
+  padding: 90px 8%;
+  background-color: #0B0F19;
+  color: white;
+}
+
+.certificatesheading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.certificatesheading p {
+  color: #8B5CF6;
+  letter-spacing: 2px;
+}
+
+.certificatesheading h2 {
+  font-size: 36px;
+  margin: 12px 0;
+}
+
+.certificatesheading h2 span {
+  color: #8B5CF6;
+}
+
+.certificatesheading h4 {
+  color: #9CA3AF;
+  font-weight: normal;
+}
+
+.certificatescontainer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.certificateCard {
+  background-color: #111827;
+  padding: 28px;
+  border: 1px solid #263244;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.certificateCard:hover {
+  transform: translateY(-7px);
+  border-color: #8B5CF6;
+}
+
+.certificateCard h3 {
+  color: #A78BFA;
+  margin-bottom: 12px;
+}
+
+.certificateCard h4 {
+  color: white;
+  margin-bottom: 12px;
+}
+
+.certificateCard p {
+  color: #9CA3AF;
+  line-height: 1.6;
+}
+
+.certificateCard span {
+  display: inline-block;
+  margin-top: 18px;
+  color: #8B5CF6;
+}
+
+@media (max-width: 900px) {
+  .certificatescontainer {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .certificatescontainer {
+    grid-template-columns: 1fr;
+  }
+}

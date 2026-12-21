@@ -1,0 +1,68 @@
+
+
+.navbar {
+  width: 100%;
+  height: 80px;
+  padding: 0 8%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background-color: #0B0F19;
+  border-bottom: 1px solid #1F2937;
+}
+
+/* Logo */
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+}
+
+.logo span {
+  color: #8B5CF6;
+}
+
+/* Navigation Links */
+
+.navlinks {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #9CA3AF;
+  font-size: 15px;
+
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #8B5CF6;
+}
+
+/* Hire Button */
+
+.hirebtn {
+  text-decoration: none;
+  color: white;
+
+  background-color: #8B5CF6;
+  padding: 11px 23px;
+
+  border-radius: 6px;
+  font-weight: 600;
+
+  transition: 0.3s;
+}
+
+.hire-btn:hover {
+  background-color: #7C3AED;
+  transform: translateY(-2px);
+}
