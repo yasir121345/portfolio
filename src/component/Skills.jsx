@@ -26,30 +26,30 @@ function Skills() {
         {
             title: "Frontend Development",
             skills: [
-                { name: "HTML5", icon: <FaHtml5 /> },
-                { name: "CSS3", icon: <FaCss3Alt /> },
-                { name: "JavaScript", icon: <FaJs /> },
-                { name: "React JS", icon: <FaReact /> },
-                { name: "Redux", icon: <SiRedux /> },
-                { name: "Bootstrap", icon: <FaBootstrap /> }
+                { name: "HTML5", icon: <FaHtml5 />, color: "#E34F26" },
+                { name: "CSS3", icon: <FaCss3Alt />, color: "#1572B6" },
+                { name: "JavaScript", icon: <FaJs />, color: "#F7DF1E" },
+                { name: "React JS", icon: <FaReact />, color: "#61DAFB" },
+                { name: "Redux", icon: <SiRedux />, color: "#764ABC" },
+                { name: "Bootstrap", icon: <FaBootstrap />, color: "#7952B3" }
             ]
         },
 
         {
             title: "Backend & Database",
             skills: [
-                { name: "Node JS", icon: <FaNodeJs /> },
-                { name: "Express JS", icon: <SiExpress /> },
-                { name: "MongoDB", icon: <SiMongodb /> },
-                { name: "MySQL", icon: <SiMysql /> }
+                { name: "Node JS", icon: <FaNodeJs />, color: "#339933" },
+                { name: "Express JS", icon: <SiExpress />, color: "#FFFFFF" },
+                { name: "MongoDB", icon: <SiMongodb />, color: "#47A248" },
+                { name: "MySQL", icon: <SiMysql />, color: "#4479A1" }
             ]
         },
 
         {
             title: "Tools & Technologies",
             skills: [
-                { name: "Git", icon: <FaGitAlt /> },
-                { name: "GitHub", icon: <FaGithub /> }
+                { name: "Git", icon: <FaGitAlt />, color: "#F05032" },
+                { name: "GitHub", icon: <FaGithub />, color: "#F0F6FC" }
             ]
         }
     ];
@@ -75,9 +75,17 @@ function Skills() {
 
                             {category.skills.map((skill, i) => (
 
-                                <div className={styles.skillcard} key={i}>
+                                <div
+                                    className={styles.skillcard}
+                                    key={i}
+                                    style={{ "--skill-color": skill.color }}
+                                >
 
-                                    <div className={styles.skillicon}>
+                                    <div className={styles.skillWatermark} aria-hidden="true">
+                                        {skill.icon}
+                                    </div>
+
+                                    <div className={styles.skillicon} style={{ color: skill.color }}>
                                         {skill.icon}
                                     </div>
 

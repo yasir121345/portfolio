@@ -1,9 +1,10 @@
 
 
 import { useState } from 'react';
+import { FaMoon, FaSun } from 'react-icons/fa';
 import style from '../styles/Navbar.module.css';
 
-function Navbar() {
+function Navbar({ theme, onToggleTheme }) {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
@@ -12,19 +13,6 @@ function Navbar() {
       <div className={style.logo}>
         Mohammad Yasir<span>.</span>
       </div>
-
-      <button
-        className={style.menuToggle}
-        type="button"
-        aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
-        aria-expanded={menuOpen}
-        aria-controls="primary-navigation"
-        onClick={() => setMenuOpen(!menuOpen)}
-      >
-        <span />
-        <span />
-        <span />
-      </button>
 
       <ul
         className={`${style.navlinks} ${menuOpen ? style.open : ''}`}
@@ -41,6 +29,31 @@ function Navbar() {
       <a href="#contact" className={style.hirebtn}>
         Hire Me
       </a>
+
+      <div className={style.navbarActions}>
+        <button
+          className={style.themeToggle}
+          type="button"
+          onClick={onToggleTheme}
+          aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`}
+        >
+          {theme === 'dark' ? <FaSun aria-hidden="true" /> : <FaMoon aria-hidden="true" />}
+          <span>{theme === 'dark' ? 'Light' : 'Dark'} theme</span>
+        </button>
+
+        <button
+          className={style.menuToggle}
+          type="button"
+          aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+          aria-expanded={menuOpen}
+          aria-controls="primary-navigation"
+          onClick={() => setMenuOpen(!menuOpen)}
+        >
+          <span />
+          <span />
+          <span />
+        </button>
+      </div>
 
     </nav>
   );

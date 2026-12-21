@@ -2,7 +2,7 @@
 
 .skills {
   padding: 100px 8%;
-  background-color: #0B0F19;
+  background-color: var(--page-bg);
 }
 
 /* Heading */
@@ -13,7 +13,7 @@
 }
 
 .skillsheading p {
-  color: #8B5CF6;
+  color: var(--accent);
   font-size: 14px;
   font-weight: bold;
   letter-spacing: 3px;
@@ -21,17 +21,17 @@
 }
 
 .skillsheading h2 {
-  color: white;
+  color: var(--text-primary);
   font-size: 40px;
   margin-bottom: 12px;
 }
 
 .skillsheading h2 span {
-  color: #8B5CF6;
+  color: var(--accent);
 }
 
 .skillsheading h4 {
-  color: #9CA3AF;
+  color: var(--text-secondary);
   font-size: 16px;
   font-weight: normal;
 }
@@ -45,14 +45,14 @@
 }
 
 .skillcategory {
-  background-color: #111827;
+  background-color: var(--surface-raised);
   padding: 30px;
-  border: 1px solid #273244;
+  border: 1px solid var(--border-color);
   border-radius: 12px;
 }
 
 .skillcategory h3 {
-  color: white;
+  color: var(--text-primary);
   font-size: 21px;
   margin-bottom: 25px;
 }
@@ -66,7 +66,10 @@
 }
 
 .skillcard {
-  background-color: #0B0F19;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background-color: var(--surface-bg);
   padding: 25px 15px;
 
   display: flex;
@@ -74,7 +77,7 @@
   align-items: center;
   gap: 12px;
 
-  border: 1px solid #273244;
+  border: 1px solid var(--border-color);
   border-radius: 10px;
 
   transition: 0.3s;
@@ -82,17 +85,35 @@
 
 .skillcard:hover {
   transform: translateY(-6px);
-  border-color: #8B5CF6;
+  border-color: var(--accent);
   box-shadow: 0 5px 20px rgba(139, 92, 246, 0.15);
+}
+
+.skillWatermark {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  display: grid;
+  place-items: center;
+  color: var(--skill-color);
+  font-size: 125px;
+  opacity: 0;
+  transform: scale(0.8) rotate(-8deg);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  pointer-events: none;
+}
+
+.skillcard:hover .skillWatermark {
+  opacity: 0.22;
+  transform: scale(1) rotate(-8deg);
 }
 
 .skillicon {
   font-size: 35px;
-  color: #8B5CF6;
 }
 
 .skillcard p {
-  color: #D1D5DB;
+  color: var(--text-primary);
   font-size: 15px;
 }
 

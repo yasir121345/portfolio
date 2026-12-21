@@ -62,8 +62,8 @@ function Home() {
 
       <div className={styles["home-image"]}>
 
-        <div className={styles["image-circle"]} aria-hidden="true">
-          MY
+        <div className={styles["image-circle"]}>
+          <img src="/profile.png" alt="Mohammad Yasir" />
         </div>
 
       </div>

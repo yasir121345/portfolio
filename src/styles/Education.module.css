@@ -2,8 +2,8 @@
 
 .education {
   padding: 90px 8%;
-  background-color: #111827;
-  color: white;
+  background-color: var(--section-bg);
+  color: var(--text-primary);
 }
 
 .educationheading {
@@ -12,7 +12,7 @@
 }
 
 .educationheading p {
-  color: #8B5CF6;
+  color: var(--accent);
   letter-spacing: 2px;
 }
 
@@ -22,11 +22,11 @@
 }
 
 .educationheading h2 span {
-  color: #8B5CF6;
+  color: var(--accent);
 }
 
 .educationheading h4 {
-  color: #9CA3AF;
+  color: var(--text-secondary);
   font-weight: normal;
 }
 
@@ -37,20 +37,20 @@
 }
 
 .educationcard {
-  background-color: #0B0F19;
+  background-color: var(--surface-bg);
   padding: 30px;
-  border: 1px solid #263244;
+  border: 1px solid var(--border-color);
   border-radius: 12px;
   transition: 0.3s;
 }
 
 .educationcard:hover {
   transform: translateY(-7px);
-  border-color: #8B5CF6;
+  border-color: var(--accent);
 }
 
 .educationcard h3 {
-  color: #A78BFA;
+  color: var(--accent-soft);
   margin-bottom: 12px;
 }
 
@@ -59,11 +59,11 @@
 }
 
 .educationcard p {
-  color: #9CA3AF;
+  color: var(--text-secondary);
   margin-bottom: 15px;
 }
 
 .educationcard span {
-  color: #8B5CF6;
+  color: var(--accent);
   font-size: 14px;
 }

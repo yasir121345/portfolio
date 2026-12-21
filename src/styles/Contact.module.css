@@ -2,8 +2,8 @@
 
 .contact {
   padding: 90px 8%;
-  background-color: #111827;
-  color: white;
+  background-color: var(--section-bg);
+  color: var(--text-primary);
 }
 
 .contactheading {
@@ -12,7 +12,7 @@
 }
 
 .contactheading p {
-  color: #8B5CF6;
+  color: var(--accent);
   letter-spacing: 2px;
 }
 
@@ -22,11 +22,11 @@
 }
 
 .contactheading h2 span {
-  color: #8B5CF6;
+  color: var(--accent);
 }
 
 .contactheading h4 {
-  color: #9CA3AF;
+  color: var(--text-secondary);
   font-weight: normal;
 }
 
@@ -37,7 +37,7 @@
 
 .contactNote {
   margin-bottom: 20px;
-  color: #9CA3AF;
+  color: var(--text-secondary);
   text-align: center;
 }
 
@@ -51,23 +51,23 @@
   display: flex;
   flex-direction: column;
   gap: 8px;
-  color: #D1D5DB;
+  color: var(--text-primary);
 }
 
 .contactForm input,
 .contactForm textarea {
   width: 100%;
   padding: 14px;
-  background-color: #0B0F19;
-  color: white;
-  border: 1px solid #263244;
+  background-color: var(--surface-bg);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
   border-radius: 8px;
   font: inherit;
 }
 
 .contactForm input:focus,
 .contactForm textarea:focus {
-  outline: 2px solid #8B5CF6;
+  outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 
@@ -79,8 +79,8 @@
   padding: 14px 22px;
   border: 0;
   border-radius: 8px;
-  background-color: #8B5CF6;
-  color: white;
+  background-color: var(--accent);
+  color: var(--button-text);
   font: inherit;
   font-weight: bold;
   cursor: pointer;
@@ -88,5 +88,5 @@
 }
 
 .contactForm button:hover {
-  background-color: #7C3AED;
+  background-color: var(--accent-hover);
 }
