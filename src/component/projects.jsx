@@ -10,7 +10,16 @@ function Projects() {
       description:
         "A responsive portfolio website built with React and Vite to present my background, skills, and work.",
       technologies: ["React", "Vite", "CSS Modules"],
-      url: "https://github.com/yasir121345/portfolio"
+      url: "https://github.com/yasir121345/portfolio",
+      liveUrl: "https://yasir121345.github.io/portfolio/"
+    },
+    {
+      title: "My Projects",
+      description:
+        "A collection of React mini-projects featuring Users and Products pages, with product management and browser-based data storage.",
+      technologies: ["React", "Vite", "React Router", "JSON Server"],
+      url: "https://github.com/yasir121345/myProjects",
+      liveUrl: "https://yasir121345.github.io/myProjects/"
     }
   ];
 
@@ -38,14 +47,26 @@ function Projects() {
               ))}
             </div>
 
-            <a
-              className={styles.projectLink}
-              href={project.url}
-              target="_blank"
-              rel="noreferrer"
-            >
-              View source
-            </a>
+            <div className={styles.projectLinks}>
+              <a
+                className={styles.projectLink}
+                href={project.url}
+                target="_blank"
+                rel="noreferrer"
+              >
+                View source
+              </a>
+              {project.liveUrl && (
+                <a
+                  className={styles.projectLink}
+                  href={project.liveUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Live demo
+                </a>
+              )}
+            </div>
 
           </div>
         ))}

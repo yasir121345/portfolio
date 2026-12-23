@@ -81,6 +81,12 @@
   text-decoration: none;
 }
 
+.projectLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
 .projectLink:hover {
   color: var(--text-primary);
   text-decoration: underline;
