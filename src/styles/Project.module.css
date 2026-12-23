@@ -37,11 +37,118 @@
 }
 
 .projectcard {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
   background-color: var(--surface-raised);
+  background-image:
+    linear-gradient(135deg, var(--project-wash), transparent 72%),
+    radial-gradient(circle at 100% 0, var(--project-glow), transparent 65%);
   padding: 28px;
   border: 1px solid var(--border-color);
   border-radius: 12px;
   transition: 0.3s;
+}
+
+.projectcard::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  top: -55px;
+  right: -50px;
+  width: 170px;
+  height: 170px;
+  border: 1px solid var(--project-ring);
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 65%, var(--project-glow), transparent 68%);
+  box-shadow: 0 0 0 20px var(--project-ring), 0 0 0 40px var(--project-ring);
+  pointer-events: none;
+}
+
+.projectcard::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  right: 22px;
+  top: 24px;
+  color: var(--project-mark);
+  font-size: clamp(2.5rem, 5vw, 3.75rem);
+  font-weight: 900;
+  letter-spacing: -0.08em;
+  line-height: 0.8;
+  pointer-events: none;
+  user-select: none;
+}
+
+.projectcard > * {
+  position: relative;
+  z-index: 1;
+}
+
+.projectcard[data-project="portfolio"] {
+  --project-glow: rgba(139, 92, 246, 0.48);
+  --project-wash: rgba(139, 92, 246, 0.16);
+  --project-ring: rgba(167, 139, 250, 0.14);
+  --project-mark: rgba(167, 139, 250, 0.2);
+}
+
+.projectcard[data-project="portfolio"]::after {
+  content: "</>";
+}
+
+.projectcard[data-project="collection"] {
+  --project-glow: rgba(14, 165, 233, 0.48);
+  --project-wash: rgba(14, 165, 233, 0.15);
+  --project-ring: rgba(56, 189, 248, 0.14);
+  --project-mark: rgba(56, 189, 248, 0.2);
+}
+
+.projectcard[data-project="collection"]::after {
+  content: "GRID";
+}
+
+.projectcard[data-project="counter"] {
+  --project-glow: rgba(34, 197, 94, 0.46);
+  --project-wash: rgba(34, 197, 94, 0.15);
+  --project-ring: rgba(74, 222, 128, 0.14);
+  --project-mark: rgba(74, 222, 128, 0.2);
+}
+
+.projectcard[data-project="counter"]::after {
+  content: "+1";
+}
+
+.projectcard[data-project="products"] {
+  --project-glow: rgba(249, 115, 22, 0.5);
+  --project-wash: rgba(249, 115, 22, 0.16);
+  --project-ring: rgba(251, 146, 60, 0.14);
+  --project-mark: rgba(251, 146, 60, 0.2);
+}
+
+.projectcard[data-project="products"]::after {
+  content: "SHOP";
+}
+
+.projectcard[data-project="users"] {
+  --project-glow: rgba(59, 130, 246, 0.48);
+  --project-wash: rgba(59, 130, 246, 0.15);
+  --project-ring: rgba(96, 165, 250, 0.14);
+  --project-mark: rgba(96, 165, 250, 0.2);
+}
+
+.projectcard[data-project="users"]::after {
+  content: "TEAM";
+}
+
+.projectcard[data-project="students"] {
+  --project-glow: rgba(236, 72, 153, 0.48);
+  --project-wash: rgba(236, 72, 153, 0.15);
+  --project-ring: rgba(244, 114, 182, 0.14);
+  --project-mark: rgba(244, 114, 182, 0.2);
+}
+
+.projectcard[data-project="students"]::after {
+  content: "ID";
 }
 
 .projectcard:hover {

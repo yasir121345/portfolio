@@ -11,7 +11,8 @@ function Projects() {
         "A responsive portfolio website built with React and Vite to present my background, skills, and work.",
       technologies: ["React", "Vite", "CSS Modules"],
       url: "https://github.com/yasir121345/portfolio",
-      liveUrl: "https://yasir121345.github.io/portfolio/"
+      liveUrl: "https://yasir121345.github.io/portfolio/",
+      theme: "portfolio"
     },
     {
       title: "My Projects",
@@ -19,7 +20,43 @@ function Projects() {
         "A collection of React mini-projects featuring Users and Products pages, with product management and browser-based data storage.",
       technologies: ["React", "Vite", "React Router", "JSON Server"],
       url: "https://github.com/yasir121345/myProjects",
-      liveUrl: "https://yasir121345.github.io/myProjects/"
+      liveUrl: "https://yasir121345.github.io/myProjects/",
+      theme: "collection"
+    },
+    {
+      title: "Counter App",
+      description:
+        "A simple interactive counter with increase, decrease, and reset controls.",
+      technologies: ["React", "useState"],
+      url: "https://github.com/yasir121345/myProjects",
+      liveUrl: "https://yasir121345.github.io/myProjects/#/counter",
+      theme: "counter"
+    },
+    {
+      title: "Product Shop",
+      description:
+        "A product management app to add, browse, edit, and delete products with details like price and rating.",
+      technologies: ["React", "CRUD", "React Router"],
+      url: "https://github.com/yasir121345/myProjects",
+      liveUrl: "https://yasir121345.github.io/myProjects/#/products",
+      theme: "products"
+    },
+    {
+      title: "Users Dashboard",
+      description:
+        "A dashboard for creating and managing a user list, with browser-based data storage on the live site.",
+      technologies: ["React", "CRUD", "React Router"],
+      url: "https://github.com/yasir121345/myProjects",
+      liveUrl: "https://yasir121345.github.io/myProjects/#/users",
+      theme: "users"
+    },
+    {
+      title: "Student Management System",
+      description:
+        "A responsive student-record app with dashboard statistics, searchable and filterable lists, and student record management.",
+      technologies: ["React", "Vite", "Bootstrap", "LocalStorage"],
+      url: "https://github.com/yasir121345/Student_Management_System",
+      theme: "students"
     }
   ];
 
@@ -35,7 +72,7 @@ function Projects() {
       <div className={styles.projectscontainer}>
 
         {projects.map((project, index) => (
-          <div className={styles.projectcard} key={index}>
+          <div className={styles.projectcard} data-project={project.theme} key={index}>
 
             <h3>{project.title}</h3>
 
